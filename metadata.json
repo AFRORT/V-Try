@@ -1,0 +1,5 @@
+{
+  "name": "AI Stylist & Virtual Mirror",
+  "description": "Real-time body analysis, color matching, and gesture-controlled virtual wardrobe using Gemini and MediaPipe.",
+  "requestFramePermissions": ["camera"]
+}
